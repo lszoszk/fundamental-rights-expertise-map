@@ -1,0 +1,346 @@
+{
+  "meta": {
+    "period": "2021-2026",
+    "variant": "B (works linked to a UAM or INP PAN researcher; manual review applied)",
+    "total_corpus_in_scope": 7198,
+    "classified_any_area": 696,
+    "dropped_not_linked_to_researcher": 99,
+    "dropped_manual_review": 88,
+    "total_fr_pubs": 509,
+    "total_fr_uam": 307,
+    "total_fr_inp": 204,
+    "total_fr_both": 2,
+    "unique_fr_researchers_total": 185,
+    "unique_fr_researchers_uam": 133,
+    "unique_fr_researchers_inp": 52,
+    "researchers_with_law_discipline": 105,
+    "researchers_other_disciplines": 80,
+    "sources": {
+      "POL-on/RAD-on": 482,
+      "Scopus": 91,
+      "OpenAlex": 177
+    },
+    "years": {
+      "2021": 47,
+      "2022": 114,
+      "2023": 94,
+      "2024": 92,
+      "2025": 144,
+      "2026": 18
+    },
+    "staff_in_scope": {
+      "inp_pan": 98,
+      "uam_five_disciplines": 487,
+      "uam_by_discipline": {
+        "nauki prawne": 132,
+        "nauki o polityce i administracji": 76,
+        "pedagogika": 132,
+        "nauki socjologiczne": 48,
+        "nauki o kulturze i religii": 88
+      }
+    },
+    "projects_in_scope": {
+      "inp": 69,
+      "uam": 205,
+      "fr_matched": 84
+    },
+    "disciplines_fr": {
+      "UAM:nauki prawne": {
+        "researchers": 53,
+        "publications": 173
+      },
+      "INP PAN:nauki prawne": {
+        "researchers": 52,
+        "publications": 204
+      },
+      "UAM:pedagogika": {
+        "researchers": 28,
+        "publications": 35
+      },
+      "UAM:nauki o polityce i administracji": {
+        "researchers": 26,
+        "publications": 67
+      },
+      "UAM:nauki socjologiczne": {
+        "researchers": 19,
+        "publications": 30
+      },
+      "UAM:nauki o kulturze i religii": {
+        "researchers": 6,
+        "publications": 7
+      },
+      "UAM:stosunki międzynarodowe": {
+        "researchers": 3,
+        "publications": 7
+      },
+      "UAM:historia": {
+        "researchers": 1,
+        "publications": 1
+      },
+      "UAM:literaturoznawstwo": {
+        "researchers": 1,
+        "publications": 1
+      },
+      "UAM:filozofia": {
+        "researchers": 1,
+        "publications": 2
+      },
+      "UAM:nauki o komunikacji społecznej i mediach": {
+        "researchers": 1,
+        "publications": 1
+      }
+    }
+  },
+  "areas": [
+    {
+      "code": "A1_nondiscrim",
+      "name": "Non-discrimination, equality & diversity",
+      "spd": "SPD C",
+      "basis": "Annex A §1(1), Scen. 2, Annex 4",
+      "pubs_total": 83,
+      "pubs_uam": 47,
+      "pubs_inp": 36,
+      "pubs_both": 0,
+      "pubs_law": 50,
+      "pubs_social": 32,
+      "pubs_interdisc": 1,
+      "researchers_total": 60,
+      "researchers_uam": 46,
+      "researchers_inp": 14,
+      "projects_total": 17,
+      "projects_uam": 9,
+      "projects_inp": 8,
+      "subtopics": {
+        "gender-based violence & women's rights": 24,
+        "non-discrimination": 18,
+        "disability & CRPD": 15,
+        "LGBTIQ+": 12,
+        "racism, xenophobia & minorities/Roma": 8,
+        "equal treatment & gender equality": 8,
+        "workplace harassment & mobbing": 6
+      }
+    },
+    {
+      "code": "A2_charter_hr",
+      "name": "EU Charter & international human rights",
+      "spd": "SPD A",
+      "basis": "Annex A §1(2), Annex 4",
+      "pubs_total": 138,
+      "pubs_uam": 64,
+      "pubs_inp": 75,
+      "pubs_both": 1,
+      "pubs_law": 128,
+      "pubs_social": 10,
+      "pubs_interdisc": 0,
+      "researchers_total": 56,
+      "researchers_uam": 30,
+      "researchers_inp": 26,
+      "projects_total": 36,
+      "projects_uam": 14,
+      "projects_inp": 22,
+      "subtopics": {
+        "human rights law, NHRI & Ombudsman": 112,
+        "ECHR & ECtHR": 66,
+        "UN treaties, NPM & torture prevention": 8,
+        "EU Charter & EU fundamental rights": 3
+      }
+    },
+    {
+      "code": "A3_civic_rol",
+      "name": "Civic space, democracy & rule of law",
+      "spd": "SPD B",
+      "basis": "Annex A §1(3–4), Annex 4",
+      "pubs_total": 83,
+      "pubs_uam": 58,
+      "pubs_inp": 25,
+      "pubs_both": 0,
+      "pubs_law": 51,
+      "pubs_social": 31,
+      "pubs_interdisc": 1,
+      "researchers_total": 51,
+      "researchers_uam": 39,
+      "researchers_inp": 12,
+      "projects_total": 27,
+      "projects_uam": 17,
+      "projects_inp": 10,
+      "subtopics": {
+        "rule of law & judicial independence": 33,
+        "civic space, CSOs & protest rights": 20,
+        "electoral rights, memory laws & democracy": 18,
+        "freedoms of expression, assembly & media": 17
+      }
+    },
+    {
+      "code": "A4_justice",
+      "name": "Justice, victims' rights & procedural safeguards",
+      "spd": "SPD D",
+      "basis": "Annex A §1(4), §3",
+      "pubs_total": 54,
+      "pubs_uam": 35,
+      "pubs_inp": 19,
+      "pubs_both": 0,
+      "pubs_law": 50,
+      "pubs_social": 4,
+      "pubs_interdisc": 0,
+      "researchers_total": 28,
+      "researchers_uam": 19,
+      "researchers_inp": 9,
+      "projects_total": 20,
+      "projects_uam": 11,
+      "projects_inp": 9,
+      "subtopics": {
+        "procedural safeguards, detention & EAW": 30,
+        "access to justice, fair trial & legal aid": 10,
+        "e-evidence & digitalisation of justice": 7,
+        "detention conditions, ill-treatment & trafficking": 5,
+        "victims' rights & restorative justice": 2
+      }
+    },
+    {
+      "code": "A5_migration_sec",
+      "name": "Migration, asylum, borders & internal security",
+      "spd": "SPD E",
+      "basis": "Annex A §1(7), Scen. 1, Annex 4",
+      "pubs_total": 75,
+      "pubs_uam": 41,
+      "pubs_inp": 34,
+      "pubs_both": 0,
+      "pubs_law": 42,
+      "pubs_social": 33,
+      "pubs_interdisc": 0,
+      "researchers_total": 41,
+      "researchers_uam": 31,
+      "researchers_inp": 10,
+      "projects_total": 17,
+      "projects_uam": 7,
+      "projects_inp": 10,
+      "subtopics": {
+        "asylum, refugees & protection": 42,
+        "borders, non-refoulement & pushbacks": 21,
+        "returns, detention & migrants' rights": 16,
+        "migration law, Pact & integration": 7,
+        "internal security & counterterrorism": 5
+      }
+    },
+    {
+      "code": "A6_tech_ai_data",
+      "name": "New technologies, AI, data protection & platforms",
+      "spd": "SPD F",
+      "basis": "Annex A §1(5), §2, Annex 4",
+      "pubs_total": 82,
+      "pubs_uam": 46,
+      "pubs_inp": 37,
+      "pubs_both": 1,
+      "pubs_law": 77,
+      "pubs_social": 4,
+      "pubs_interdisc": 1,
+      "researchers_total": 36,
+      "researchers_uam": 20,
+      "researchers_inp": 16,
+      "projects_total": 16,
+      "projects_uam": 9,
+      "projects_inp": 7,
+      "subtopics": {
+        "AI, AI Act, algorithmic governance & neurorights": 45,
+        "GDPR, data protection & privacy": 31,
+        "DSA, digital platforms & disinformation": 12,
+        "surveillance, cybercrime & digital rights": 1
+      }
+    },
+    {
+      "code": "A7_socioecon",
+      "name": "Socio-economic rights & vulnerable groups",
+      "spd": "SPD A/C/G",
+      "basis": "Annex A §1(6), §3, Annex 4",
+      "pubs_total": 38,
+      "pubs_uam": 28,
+      "pubs_inp": 10,
+      "pubs_both": 0,
+      "pubs_law": 26,
+      "pubs_social": 12,
+      "pubs_interdisc": 0,
+      "researchers_total": 26,
+      "researchers_uam": 19,
+      "researchers_inp": 7,
+      "projects_total": 6,
+      "projects_uam": 5,
+      "projects_inp": 1,
+      "subtopics": {
+        "poverty, exclusion, housing & homelessness": 12,
+        "labour rights, unions & whistleblowers": 11,
+        "socio-economic rights & Social Charter": 8,
+        "health, education, patients & older people": 7
+      }
+    },
+    {
+      "code": "A8_hate",
+      "name": "Hate crime & hate speech",
+      "spd": "SPD C",
+      "basis": "Annex A §1(8), §3",
+      "pubs_total": 15,
+      "pubs_uam": 9,
+      "pubs_inp": 6,
+      "pubs_both": 0,
+      "pubs_law": 9,
+      "pubs_social": 6,
+      "pubs_interdisc": 0,
+      "researchers_total": 12,
+      "researchers_uam": 7,
+      "researchers_inp": 5,
+      "projects_total": 1,
+      "projects_uam": 1,
+      "projects_inp": 0,
+      "subtopics": {
+        "hate speech & hate crime": 11,
+        "antisemitism, anti-Muslim & online hate": 4
+      }
+    },
+    {
+      "code": "A9_child",
+      "name": "Rights of the child",
+      "spd": "SPD A",
+      "basis": "Annex A §1(9), §3, Annex 4",
+      "pubs_total": 26,
+      "pubs_uam": 12,
+      "pubs_inp": 14,
+      "pubs_both": 0,
+      "pubs_law": 18,
+      "pubs_social": 8,
+      "pubs_interdisc": 0,
+      "researchers_total": 17,
+      "researchers_uam": 10,
+      "researchers_inp": 7,
+      "projects_total": 10,
+      "projects_uam": 5,
+      "projects_inp": 5,
+      "subtopics": {
+        "children's rights & CRC": 12,
+        "child protection, juvenile justice & migrant children": 10,
+        "children online, cyberbullying & protection": 4
+      }
+    },
+    {
+      "code": "A10_biz_env",
+      "name": "Business, environment & sustainability rights",
+      "spd": "SPD G",
+      "basis": "Annex A §1(10), §3",
+      "pubs_total": 12,
+      "pubs_uam": 11,
+      "pubs_inp": 1,
+      "pubs_both": 0,
+      "pubs_law": 6,
+      "pubs_social": 6,
+      "pubs_interdisc": 0,
+      "researchers_total": 10,
+      "researchers_uam": 9,
+      "researchers_inp": 1,
+      "projects_total": 3,
+      "projects_uam": 3,
+      "projects_inp": 0,
+      "subtopics": {
+        "business & human rights, CSDDD & forced labour": 6,
+        "climate/environmental rights & just transition": 5
+      }
+    }
+  ]
+}
