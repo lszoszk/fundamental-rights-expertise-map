@@ -54,7 +54,7 @@ python src/analyze.py        # writes results/
 python src/render_chart.py   # writes figures/expertise_coverage.svg
 ```
 
-The PNG version of the chart was produced from the SVG in a headless browser at 2× scale. A new download will give slightly different numbers, as the registries change daily.
+The PNG chart above was redrawn in Times New Roman (without the title and the summary boxes) from the same numbers as the SVG produced by `src/render_chart.py`. A new download will give slightly different numbers, as the registries change daily.
 
 ## Licence and credits
 
